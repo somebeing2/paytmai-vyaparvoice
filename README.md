@@ -1,9 +1,9 @@
 # PaytmAI VyaparVoice - Merchant Growth, Operations & Retention Assistant
 
 **Live Render Demo:** [https://paytmai-vyaparvoice.onrender.com](https://paytmai-vyaparvoice.onrender.com)
-**Track 1:** Merchant Growth AI | **Team:** SemiTechnical | **Author:** Kevin Joseph
+**Track 1:** Merchant Growth AI | **Team:** SemiTechnical (solo entry) | **Author:** Kevin Joseph
 
-**PaytmAI VyaparVoice** is a voice-first vernacular decision and retention prototype for neighbourhood kiranas and darshinis using Paytm QR and Soundbox (*Sri Krishna Darshini & Provisions, Indiranagar, Bengaluru*). It analyses a shop's QR payment ledger to spot silent regulars, dead-hour troughs, weekend stock spikes, and delayed frequent visitors, then reads a 3-sentence closing briefing in **Kannada, Hindi, or English**, accepts verbal or one-tap offer budgets (`Rs 50` to `Rs 2,500`) with mandatory readback confirmation, enforces hard spend caps with spoken `50%`, `80%`, and `100%` alerts, and measures returning visits against a randomized `80/20` non-offer holdout group without ever letting an LLM invent or alter a single number.
+**PaytmAI VyaparVoice** is a voice-first vernacular decision and retention prototype for neighbourhood kiranas and darshinis using Paytm QR and Soundbox (*Sri Krishna Darshini & Provisions, Indiranagar, Bengaluru*). It analyses a shop's QR payment ledger to spot silent regulars, dead-hour troughs, weekend stock spikes, and delayed frequent visitors, then reads a 3-sentence closing briefing in **Kannada, Hindi, or English**, accepts verbal or one-tap offer budgets (`Rs 50` to `Rs 2,500`) with mandatory readback confirmation, enforces hard spend caps with spoken `50%`, `80%`, and `100%` alerts, and measures returning visits against a fixed `80/20` non-offer holdout group without ever letting an LLM invent or alter a single number.
 
 ---
 
